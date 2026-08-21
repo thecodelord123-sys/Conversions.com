@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    body {
+        background-color: #818080;
+        font-family: Arial, sans-serif;
+        text-align: left;
+    }
+    
+    h1{
+        color: #2b5b8a;
+        font-size: 50px;
+        text-shadow: 2px 2px 2px #4c5096, 4px 4px 4px #5a2e2e, 6px 6px 6px #170909;
+    }
+
+    input {
+        padding: 10px;
+        margin: 10px;
+        border-radius: 360px;
+        border: 5px solid #211041;
+    }
+
+    button {
+        padding: 10px 20px;
+        margin: 10px;
+        border-radius: 360px;
+        border: none;
+        background-color: #3f158f;
+        color: #ffffff;
+        cursor: pointer;
+    }
+
+    div {
+        margin: 20px 0;
+        border: 3px solid #302f2f;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.7),
+        inset 0 -12px 20px rgba(0, 0, 0, 0.18),
+        0 8px 16px rgba(0, 0, 0, 0.15);
+
+    }
+    
+
+
+    h2 {
+        color: #070303;
+        font-size: 35px;
+        text-shadow: 1px 1px #000000;
+        text-decoration: underline;
+        
+    }
+
+    ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        overflow: hidden;
+        background-color: #53328f;
+        border-radius: 360px;    
+       }
+    
+       ul li {
+        float: left;
+        border-radius: 360px;
+    }
+
+    ul li a {
+        text-decoration: none;
+        color: #211010;
+        display: block;
+        text-align: center;
+        padding: 14px 16px;
+        border-radius: 360px;
+        box-shadow:
+        inset 0 1px 0 rgba(58, 58, 191, 0.7),
+        inset 0 -12px 20px rgba(38, 46, 203, 0.653),
+        0 8px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    ul li a:hover {
+        background-color: #488acc;
+    }
+
+    h3 {
+        color: #070303;
+        font-size: 25px;
+        text-shadow: 1px 1px #000000;
+    }
+</style>
+
+<script>
+    function Convert1() {
+    const x = parseFloat(document.getElementById("inputNumber").value);
+    const y = x * 2.54;
+    document.getElementById("result").innerHTML = y + " Centimeters";
+    }
+
+    function Convert2() {
+        const x = parseFloat(document.getElementById("inputNumber2").value);
+        const y = x / 36;
+        document.getElementById("result2").innerHTML = y + " Yards";
+    }
+
+    function Convert3() {
+        const x = parseFloat(document.getElementById("inputNumber3").value);
+        const y = x / 12;
+        document.getElementById("result3").innerHTML = y + " Feet";
+    }
+
+    function Convert4() {
+        const x = parseFloat(document.getElementById("inputNumber4").value);
+        const y = x * 12;
+        document.getElementById("result4").innerHTML = y + " Inches";
+    }
+</script>
+
+
+<body>
+
+<h1>Conversions.com</h1>
+
+<ul>
+    <li><a href="Conversions%28Proto%29.html">Home</a></li>
+    <li><a href="Special.html">Special Conversions</a></li>
+    <li><a href="About.html">About</a></li>
+</ul>
+
+
+<form> 
+
+<h2>About Us</h2>
+<div>
+    <h3>Conversions.com is an online conversion tool that provides easy and accurate conversions between various units of measurement.</h3>
+    <h3>For school, or for personal use. We offer amazing functionality! The open source project is available on GitHub.</h3>
+</div>
+
+<p>Copyright © 2026 Cody Kniedler. All rights reserved.</p>
+
+
+</body>
+</html>
